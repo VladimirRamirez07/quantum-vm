@@ -1,0 +1,10 @@
+# A deliberately redundant circuit to show the optimizer at work.
+# Run with --optimize: the H.H and CX.CX pairs cancel to nothing.
+qreg 2
+h q0
+h q0
+cx q0 q1
+cx q0 q1
+rz 0.5 q1
+rz -0.5 q1
+measure
