@@ -1,0 +1,5 @@
+# Bell state: (|00> + |11>) / sqrt(2)
+qreg 2
+h q0
+cx q0 q1
+measure
